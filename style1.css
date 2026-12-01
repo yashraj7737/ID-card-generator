@@ -1,0 +1,310 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5fb;
+    color: #25324a;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #173c76;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #718096;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.form-section,
+.preview-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #243b5312;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #173c76;
+}
+
+h3 {
+    margin: 22px 0 15px;
+    color: #315b94;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin: 15px 0 7px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce3ef;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    background: #fbfcff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #3976d3;
+}
+
+textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 18px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#generateBtn,
+#downloadBtn {
+    width: 100%;
+    margin-top: 20px;
+    background: #2157a3;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tab {
+    flex: 1;
+    background: #e9eef7;
+    color: #31517d;
+}
+
+.tab.active {
+    background: #2157a3;
+    color: white;
+}
+
+.id-card {
+    width: 100%;
+    max-width: 420px;
+    min-height: 260px;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #d8e2f0;
+    box-shadow: 0 8px 25px #1b365b20;
+    color: #23334c;
+}
+
+.card-header {
+    background: #17447e;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    gap: 12px;
+}
+
+.logo {
+    height: 43px;
+    width: 43px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: white;
+    color: #17447e;
+    font-weight: bold;
+}
+
+.card-header h3 {
+    color: white;
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.card-header p {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.front-content {
+    display: flex;
+    gap: 15px;
+    padding: 20px 15px;
+    min-height: 155px;
+}
+
+.photo-box img {
+    width: 100px;
+    height: 120px;
+    object-fit: cover;
+    border: 2px solid #d9e4f3;
+    border-radius: 5px;
+}
+
+.student-info {
+    min-width: 0;
+}
+
+.student-info h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #17447e;
+    overflow-wrap: anywhere;
+}
+
+.student-info p {
+    font-size: 11px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.card-footer {
+    background: #edf3fa;
+    display: flex;
+    justify-content: space-between;
+    padding: 11px 15px;
+    color: #17447e;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.back-header {
+    background: #17447e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.back-header h2 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.back-header p {
+    font-size: 11px;
+}
+
+.back-content {
+    padding: 20px;
+    min-height: 155px;
+}
+
+.back-content p {
+    font-size: 12px;
+    margin-top: 12px;
+    color: #17447e;
+}
+
+.back-content span {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    display: block;
+    margin-top: 4px;
+}
+
+.signature {
+    text-align: right;
+    padding: 10px 20px;
+}
+
+.signature div {
+    width: 100px;
+    margin-left: auto;
+    border-bottom: 1px solid #555;
+    margin-bottom: 5px;
+}
+
+.signature p {
+    font-size: 10px;
+}
+
+.back-footer {
+    text-align: center;
+    background: #edf3fa;
+    padding: 12px;
+    font-size: 10px;
+    color: #17447e;
+}
+
+.hidden {
+    display: none;
+}
+
+.download-buttons {
+    max-width: 420px;
+    margin: auto;
+}
+
+@media(max-width: 850px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 450px) {
+    .container {
+        padding: 15px 10px;
+    }
+
+    .form-section,
+    .preview-section {
+        padding: 15px;
+    }
+
+    .front-content {
+        gap: 10px;
+    }
+
+    .photo-box img {
+        width: 85px;
+        height: 110px;
+    }
+
+    .student-info h2 {
+        font-size: 15px;
+    }
+}

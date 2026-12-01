@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student ID Card Generator</title>
+
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <h1>Student ID Card Generator</h1>
+        <p>Create your professional student identity card</p>
+    </header>
+
+
+    <main>
+
+        <!-- STUDENT FORM -->
+        <section class="form-section">
+
+            <h2>Enter Student Details</h2>
+
+            <form id="idForm">
+
+                <h3>Front Side Details</h3>
+
+                <label>Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter full name"
+                    required
+                >
+
+                <label>Course</label>
+                <input
+                    type="text"
+                    id="course"
+                    placeholder="e.g. B.Tech"
+                    required
+                >
+
+                <label>Branch</label>
+                <input
+                    type="text"
+                    id="branch"
+                    placeholder="e.g. Computer Science"
+                    required
+                >
+
+                <label>Semester</label>
+                <select id="semester" required>
+                    <option value="">Select Semester</option>
+                    <option>1st Semester</option>
+                    <option>2nd Semester</option>
+                    <option>3rd Semester</option>
+                    <option>4th Semester</option>
+                    <option>5th Semester</option>
+                    <option>6th Semester</option>
+                    <option>7th Semester</option>
+                    <option>8th Semester</option>
+                </select>
+
+                <label>Date of Birth</label>
+                <input
+                    type="date"
+                    id="dob"
+                    required
+                >
+
+                <label>Profile Photo</label>
+                <input
+                    type="file"
+                    id="photo"
+                    accept="image/*"
+                >
+
+
+                <h3>Back Side Details</h3>
+
+                <label>Father's Name</label>
+                <input
+                    type="text"
+                    id="father"
+                    placeholder="Enter father's name"
+                    required
+                >
+
+                <label>Mobile Number</label>
+                <input
+                    type="tel"
+                    id="mobile"
+                    placeholder="10 digit mobile number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+                <label>Address</label>
+                <textarea
+                    id="address"
+                    placeholder="Enter complete address"
+                    required
+                ></textarea>
+
+
+                <button type="button" id="generateBtn">
+                    Generate ID Card
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- ID CARD PREVIEW -->
+        <section class="preview-section">
+
+            <h2>ID Card Preview</h2>
+
+
+            <!-- BOTH CARDS SIDE BY SIDE -->
+            <div class="cards-container">
+
+
+                <!-- FRONT SIDE -->
+                <div class="card-wrapper">
+
+                    <h3>Front Side</h3>
+
+                    <div class="id-card" id="frontCard">
+
+                        <div class="card-header">
+
+                            <div class="logo">
+                                ST
+                            </div>
+
+                            <div>
+                                <h3>STUDENT IDENTITY CARD</h3>
+                                <p>INSTITUTE / COLLEGE</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="front-content">
+
+                            <div class="photo-box">
+
+                                <img
+                                    id="previewPhoto"
+                                    src="https://placehold.co/110x125/e8eef8/52627a?text=PHOTO"
+                                    alt="Student Photo"
+                                >
+
+                            </div>
+
+
+                            <div class="student-info">
+
+                                <h2 id="showName">
+                                    Student Name
+                                </h2>
+
+                                <p>
+                                    <b>Course:</b>
+                                    <span id="showCourse">-</span>
+                                </p>
+
+                                <p>
+                                    <b>Branch:</b>
+                                    <span id="showBranch">-</span>
+                                </p>
+
+                                <p>
+                                    <b>Semester:</b>
+                                    <span id="showSemester">-</span>
+                                </p>
+
+                                <p>
+                                    <b>DOB:</b>
+                                    <span id="showDob">-</span>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="card-footer">
+
+                            <span>STUDENT ID CARD</span>
+
+                            <span>2026-27</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- BACK SIDE -->
+                <div class="card-wrapper">
+
+                    <h3>Back Side</h3>
+
+                    <div class="id-card back-card" id="backCard">
+
+
+                        <div class="back-header">
+
+                            <h2>STUDENT INFORMATION</h2>
+
+                            <p>INSTITUTE / COLLEGE</p>
+
+                        </div>
+
+
+                        <div class="back-content">
+
+                            <p>
+                                <b>Father's Name:</b>
+                            </p>
+
+                            <span id="showFather">-</span>
+
+
+                            <p>
+                                <b>Mobile Number:</b>
+                            </p>
+
+                            <span id="showMobile">-</span>
+
+
+                            <p>
+                                <b>Address:</b>
+                            </p>
+
+                            <span id="showAddress">-</span>
+
+                        </div>
+
+
+                        <div class="signature">
+
+                            <div></div>
+
+                            <p>Authorized Signature</p>
+
+                        </div>
+
+
+                        <div class="back-footer">
+
+                            If found, please return to the institute.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- DOWNLOAD BUTTON -->
+            <div class="download-buttons">
+
+                <button type="button" id="downloadBtn">
+                    Download ID Card PDF
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- PDF LIBRARY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+
+<!-- JAVASCRIPT -->
+<script src="script1.js"></script>
+
+
+</body>
+
+</html>
